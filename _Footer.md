@@ -1,0 +1,1 @@
+![Frontend Masters Logo](url(https://static.frontendmasters.com/assets/fm/js/static/frontendmasters.e1e10b58c1.svg))
